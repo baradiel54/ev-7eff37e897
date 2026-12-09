@@ -1,0 +1,113 @@
+{
+  "$schema": "./schema.json",
+  "version": 1,
+  "defaultPreset": "iskandinav",
+  "library": {
+    "boya-beyaz":        { "color": "#f1eee8", "roughness": 0.92, "normalMap": "painted_plaster_wall/nor.jpg", "normalScale": 0.25, "tile": 2.5 },
+    "boya-kirik-beyaz":  { "color": "#ece6dc", "roughness": 0.92, "normalMap": "painted_plaster_wall/nor.jpg", "normalScale": 0.25, "tile": 2.5 },
+    "tavan-beyaz":       { "color": "#f5f3ef", "roughness": 0.95 },
+    "parke-mese":        { "map": "wood_floor/diff.jpg", "normalMap": "wood_floor/nor.jpg", "roughnessMap": "wood_floor/rough.jpg", "tile": 2.2, "roughness": 1.0, "normalScale": 0.6 },
+    "parke-acik-mese":   { "map": "laminate_floor_02/diff.jpg", "normalMap": "laminate_floor_02/nor.jpg", "roughnessMap": "laminate_floor_02/rough.jpg", "tile": 2.4, "roughness": 1.0, "normalScale": 0.5, "color": "#fff8f0" },
+    "mermer-beyaz":      { "map": "marble_01/diff.jpg", "normalMap": "marble_01/nor.jpg", "roughnessMap": "marble_01/rough.jpg", "tile": 1.6, "roughness": 0.6 },
+    "fayans-beyaz-uzun": { "map": "long_white_tiles/diff.jpg", "normalMap": "long_white_tiles/nor.jpg", "roughnessMap": "long_white_tiles/rough.jpg", "tile": 1.2, "roughness": 0.7 },
+    "fayans-gri":        { "map": "large_grey_tiles/diff.jpg", "normalMap": "large_grey_tiles/nor.jpg", "roughnessMap": "large_grey_tiles/rough.jpg", "tile": 1.8, "roughness": 0.9, "color": "#d9d6d1" },
+    "kumas-keten":       { "color": "#d6cfc2", "normalMap": "rough_linen/nor.jpg", "roughnessMap": "rough_linen/rough.jpg", "tile": 0.45, "roughness": 1.0, "sheen": 0.6, "sheenColor": "#f3ede4" },
+    "kumas-keten-acik":  { "use": "kumas-keten", "color": "#e9e3d8" },
+    "kumas-gri":         { "use": "kumas-keten", "color": "#a7a39c" },
+    "kumas-bukle":       { "color": "#ebe5da", "normalMap": "wool_boucle/nor.jpg", "tile": 0.35, "roughness": 1.0, "sheen": 0.7, "sheenColor": "#ffffff" },
+    "hali-jut":          { "map": "hessian_230/diff.jpg", "normalMap": "hessian_230/nor.jpg", "tile": 0.7, "roughness": 1.0 },
+    "lake-beyaz-mat":    { "color": "#efece6", "roughness": 0.55 },
+    "lake-beyaz":        { "color": "#f3f2ee", "roughness": 0.3 },
+    "mese-ahsap":        { "map": "laminate_floor_02/diff.jpg", "normalMap": "laminate_floor_02/nor.jpg", "tile": 1.4, "roughness": 0.55, "normalScale": 0.3 },
+    "ceviz-ahsap":       { "map": "wood_floor/diff.jpg", "normalMap": "wood_floor/nor.jpg", "tile": 1.4, "roughness": 0.5, "normalScale": 0.3, "color": "#c8b8a8" },
+    "tezgah-kuvars":     { "color": "#e8e4dc", "roughness": 0.22 },
+    "seramik-beyaz":     { "color": "#fbfbfa", "roughness": 0.1, "clearcoat": 0.6 },
+    "krom":              { "color": "#ececec", "metalness": 1.0, "roughness": 0.1 },
+    "metal-firca":       { "color": "#c7c7c4", "metalness": 0.9, "roughness": 0.35 },
+    "metal-siyah":       { "color": "#1e1e1e", "metalness": 0.5, "roughness": 0.45 },
+    "plastik-beyaz":     { "color": "#f3f3f1", "roughness": 0.4 },
+    "ekran-siyah":       { "color": "#060606", "roughness": 0.06, "metalness": 0.0, "envMapIntensity": 1.5 },
+    "cam-pencere":       { "color": "#1e2626", "opacity": 0.1, "roughness": 0.02, "envMapIntensity": 2.5, "castShadow": false },
+    "cam-dus":           { "color": "#2a3432", "opacity": 0.12, "roughness": 0.02, "envMapIntensity": 2.5, "castShadow": false },
+    "cam-buzlu":         { "color": "#eef2f2", "opacity": 0.6, "roughness": 0.35, "castShadow": false },
+    "tul-perde":         { "color": "#f8f6f1", "opacity": 0.42, "roughness": 0.95, "side": "double", "castShadow": false },
+    "isik-difuzor":      { "color": "#fffaf0", "emissive": "#fff1d6", "emissiveIntensity": 1.6, "roughness": 0.6 },
+    "siva-dis":          { "color": "#e4e0d8", "roughness": 0.95, "normalMap": "painted_plaster_wall/nor.jpg", "normalScale": 0.6, "tile": 2.0 },
+    "cati":              { "color": "#5a5a58", "roughness": 0.9 }
+  },
+  "presets": {
+    "orijinal": {
+      "name": "Orijinal",
+      "description": "Mimarın seçtiği renkler, gerçekçi malzemelerle",
+      "i18n": {
+        "ru": { "name": "Оригинальный", "description": "Цвета, выбранные архитектором, с реалистичными материалами" },
+        "en": { "name": "Original", "description": "The architect's colours with realistic materials" }
+      },
+      "slots": {
+        "*.duvar": "boya-beyaz",
+        "*.tavan": "tavan-beyaz",
+        "*.zemin": "parke-mese",
+        "banyo.zemin": "fayans-gri",   "banyo.duvar": "fayans-beyaz-uzun",
+        "duswc.zemin": "fayans-gri",   "duswc.duvar": "fayans-beyaz-uzun",
+        "camasir.zemin": "fayans-gri",
+        "kiler.zemin": "fayans-gri",
+        "giris.zemin": "fayans-gri",
+        "dis.cephe": "siva-dis",
+        "dis.cati": "cati"
+      },
+      "materials": {
+        "m29": "lake-beyaz-mat",
+        "m38": "mese-ahsap",
+        "m33": "ekran-siyah",
+        "m42": "ekran-siyah",
+        "m39": "cam-pencere",
+        "m43": "cam-dus",
+        "m14": "cam-buzlu",
+        "m19": "seramik-beyaz",
+        "m41": "seramik-beyaz",
+        "m25": "seramik-beyaz",
+        "m16": "isik-difuzor",
+        "m05": "metal-firca",
+        "m09": "lake-beyaz-mat",
+        "m17": "lake-beyaz",
+        "m02": "lake-beyaz-mat",
+        "m23": "metal-siyah",
+        "m03": { "side": "double", "roughness": 1.0 },
+        "m11": { "roughness": 1.0 }
+      },
+      "elements": {
+        "layer:Элементы солнцезащиты & material:m29": { "material": "tul-perde", "castShadow": false },
+        "layer:Кондиционеры": { "material": "plastik-beyaz" },
+        "guid:E2D55FAE-EC0F-414B-8AFC-160DCCD04E84": { "material": "mese-ahsap" }
+      },
+      "lighting": { "sunAzimuth": 115, "sunIntensity": 3.0, "envIntensity": 0.9, "exposure": 1.0, "skyIntensity": 1.0, "warmth": 0.15 }
+    },
+    "iskandinav": {
+      "name": "İskandinav",
+      "extends": "orijinal",
+      "description": "Açık meşe, kırık beyaz duvar, keten tonları",
+      "i18n": {
+        "ru": { "name": "Скандинавский", "description": "Светлый дуб, молочно-белые стены, льняные оттенки" },
+        "en": { "name": "Scandinavian", "description": "Light oak, off-white walls, linen tones" }
+      },
+      "slots": {
+        "*.duvar": "boya-kirik-beyaz",
+        "*.zemin": "parke-acik-mese",
+        "banyo.zemin": "mermer-beyaz",   "banyo.duvar": "fayans-beyaz-uzun",
+        "duswc.zemin": "mermer-beyaz",   "duswc.duvar": "fayans-beyaz-uzun",
+        "camasir.zemin": "mermer-beyaz",
+        "kiler.zemin": "parke-acik-mese",
+        "giris.zemin": "parke-acik-mese"
+      },
+      "materials": {
+        "m11": "kumas-keten",
+        "m03": { "use": "kumas-keten-acik", "side": "double" },
+        "m28": "kumas-bukle",
+        "m01": "mese-ahsap",
+        "m13": "kumas-bukle",
+        "m21": "mese-ahsap"
+      },
+      "lighting": { "exposure": 1.05, "warmth": 0.3 }
+    }
+  }
+}
