@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "intensity": 3.141592653589793,
+ "range": 2.0,
+ "encoding": "srgb8",
+ "atlases": [
+  "lightmaps/orijinal.png"
+ ],
+ "vertexRange": 2.0,
+ "size": 3072,
+ "samples": 256,
+ "sun": {
+  "azimuth": 115,
+  "elevation": 47.9,
+  "strength": 3.0
+ },
+ "scene": "orijinal",
+ "exposure": 18.59,
+ "preset": "orijinal",
+ "baked": "2026-12-23 21:28"
+}

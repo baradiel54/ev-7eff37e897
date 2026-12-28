@@ -1,0 +1,20 @@
+{
+ "version": 1,
+ "intensity": 3.141592653589793,
+ "range": 2.0,
+ "encoding": "srgb8",
+ "atlases": [
+  "lightmaps/lightmap0.png"
+ ],
+ "vertexRange": 2.0,
+ "size": 4096,
+ "samples": 128,
+ "sun": {
+  "azimuth": 115,
+  "elevation": 47.9,
+  "strength": 3.0
+ },
+ "exposure": 19.06,
+ "preset": "iskandinav",
+ "baked": "2026-12-09 22:33"
+}
